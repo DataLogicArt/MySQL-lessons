@@ -25,17 +25,17 @@ CREATE TABLE employee_salary (
 
 INSERT INTO employee_information (employee_id, first_name, last_name, age, gender, birth_date)
 VALUES
-(1,'Elena', 'Gladishevskaya', 44, 'Female','1979-09-25'),
-(3,'Tom', 'Krut', 36, 'Male', '1987-03-04'),
-(4, 'Amelya', 'Mokina', 29, 'Female', '1994-03-27'),
-(5, 'Victor', 'Gusev', 61, 'Male', '1962-08-28'),
-(6, 'Diana', 'Mirnaya', 46, 'Female', '1977-07-30'),
-(7, 'Anna', 'Pokina', 35, 'Female', '1988-12-01'),
-(8, 'Leonid', 'Krykov', 43, 'Male', '1980-11-11'),
-(9, 'Alexander', 'Krasivyi', 38, 'Male', '1985-07-26'),
-(10, 'Andrei', 'Derin', 34, 'Male', '1989-03-25'),
-(11, 'Maxim', 'Krutoi', 40, 'Male', '1983-06-14'),
-(12, 'Leonid', 'Snejnyi', 37, 'Male', '1986-07-27');
+(1,'Elena', 'Gladishevskaya', 46, 'Female','1979-09-25'),
+(3,'Tom', 'Krut', 38, 'Male', '1987-03-04'),
+(4, 'Amelya', 'Mokina', 31, 'Female', '1994-03-27'),
+(5, 'Victor', 'Gusev', 63, 'Male', '1962-08-28'),
+(6, 'Diana', 'Mirnaya', 48, 'Female', '1977-07-30'),
+(7, 'Anna', 'Pokina', 37, 'Female', '1988-12-01'),
+(8, 'Leonid', 'Krykov', 45, 'Male', '1980-11-11'),
+(9, 'Alexander', 'Krasivyi', 40, 'Male', '1985-07-26'),
+(10, 'Andrei', 'Derin', 36, 'Male', '1989-03-25'),
+(11, 'Maxim', 'Krutoi', 42, 'Male', '1983-06-14'),
+(12, 'Leonid', 'Snejnyi', 39, 'Male', '1986-07-27');
 
 
 INSERT INTO employee_salary (employee_id, first_name, last_name, occupation, salary, dept_id)
